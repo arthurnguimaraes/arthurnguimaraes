@@ -8,10 +8,10 @@ Gosto de entender como as coisas funcionam por dentro: estruturas de dados, banc
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![SAP ABAP](https://img.shields.io/badge/SAP%20ABAP-0FAAFF?style=flat&logo=sap&logoColor=white)
+![SAP ABAP](https://img.shields.io/badge/SAP%20ABAP-0FAAFF?style=flat)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly%20%2F%20Dash-3F4F75?style=flat&logo=plotly&logoColor=white)
+![Plotly Dash](https://img.shields.io/badge/Plotly%20Dash-3F4F75?style=flat)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
