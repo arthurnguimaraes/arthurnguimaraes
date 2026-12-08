@@ -2,8 +2,6 @@
 
 Estudante de **Engenharia de Software** na UNIALFA (Goiânia, GO) e **estagiário de desenvolvimento ABAP (SAP)** na LIT Solutions.
 
-Gosto de entender como as coisas funcionam por dentro: estruturas de dados, banco de dados e sistemas que resolvem problemas reais.
-
 ### 🛠️ Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
